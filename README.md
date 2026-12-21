@@ -11,14 +11,6 @@ University of Sciences and Arts of Lebanon (USAL), Beirut - Graduated 2026
 
 Completed the Cisco CCNA networking curriculum. This is a completed curriculum qualification, not a claim of CCNA certification.
 
-## Technical skills
-
-- **Security monitoring:** Elastic Stack, Filebeat, Kibana, Wazuh, OpenSearch, structured logging, alert review, GeoIP enrichment
-- **Network security:** TCP/IP, DNS, routing, NAT, VLANs, OPNsense, firewall policy, Suricata, OpenVPN, Nginx
-- **Attack surface and web security:** certificate transparency, DNS posture, HTTP/TLS review, WAF engineering, endpoint discovery, verification, and scope enforcement
-- **Platforms and development:** Linux, Windows, AWS EC2, Docker, Python, FastAPI, TypeScript, React, Node.js, SQL, Git
-- **Security integrations:** Cloudflare D1, Drizzle ORM, Cert Spotter, Cloudflare DNS over HTTPS, GitHub Code Search, endoflife.date, and Telegram Bot API
-
 ## Featured cybersecurity projects
 
 ### [ScopeHarbor](https://github.com/YOUSSEFALATRACHE/cybersecurity-portfolio/tree/main/projects/scopeharbor)
@@ -41,3 +33,11 @@ Academic lab covering Wazuh manager and Linux agent deployment, centralized secu
 
 - [Detailed cybersecurity portfolio](https://github.com/YOUSSEFALATRACHE/cybersecurity-portfolio)
 - [LinkedIn](https://www.linkedin.com/in/youssefalatrache)
+
+## Technical skills
+
+- **Security monitoring:** Elastic Stack, Filebeat, Kibana, Wazuh, OpenSearch, structured logging, alert review, GeoIP enrichment
+- **Network security:** TCP/IP, DNS, routing, NAT, VLANs, OPNsense, firewall policy, Suricata, OpenVPN, Nginx
+- **Attack surface and web security:** certificate transparency, DNS posture, HTTP/TLS review, WAF engineering, endpoint discovery, verification, and scope enforcement
+- **Platforms and development:** Linux, Windows, AWS EC2, Docker, Python, FastAPI, TypeScript, React, Node.js, SQL, Git
+- **Security integrations:** Cloudflare D1, Drizzle ORM, Cert Spotter, Cloudflare DNS over HTTPS, GitHub Code Search, endoflife.date, and Telegram Bot API
